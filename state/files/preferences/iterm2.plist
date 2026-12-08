@@ -1552,6 +1552,7 @@
 		<string>3.6.10</string>
 		<string>3.6.2</string>
 		<string>3.5.12</string>
+		<string>3.7.9</string>
 		<string>3.7.3</string>
 		<string>3.6.1</string>
 		<string>3.6.6</string>
@@ -1569,7 +1570,7 @@
 		<string>Monaco</string>
 	</array>
 	<key>NoSyncBackupUpdateLastCheck</key>
-	<date>2026-11-19T13:42:16Z</date>
+	<date>2026-12-08T12:41:15Z</date>
 	<key>NoSyncBrowserUpsell</key>
 	<true/>
 	<key>NoSyncBrowserUpsell_selection</key>
@@ -1634,7 +1635,7 @@
 	<key>NoSyncPersistentRateLimitedUpdates</key>
 	<dict>
 		<key>CheckForUpdatedUv</key>
-		<real>816874815.84194696</real>
+		<real>818512755.46501398</real>
 	</dict>
 	<key>NoSyncRecordedVariables</key>
 	<dict>
@@ -3059,16 +3060,31 @@
 	<true/>
 	<key>NoSyncSuppressedAlertsCatalog</key>
 	<dict>
+		<key>Announcement:PreventEscapeSequenceFromClearingHistory</key>
+		<dict>
+			<key>count</key>
+			<integer>93</integer>
+			<key>lastSuppressed</key>
+			<real>817953127.18962598</real>
+			<key>selectionLabel</key>
+			<string>Always Allow</string>
+			<key>suppressingValue</key>
+			<false/>
+			<key>title</key>
+			<string>A control sequence attempted to clear scrollback history. Allow this in the future?</string>
+			<key>userDefaultsKey</key>
+			<string>PreventEscapeSequenceFromClearingHistory</string>
+		</dict>
 		<key>NoSyncBrowserUpsell</key>
 		<dict>
 			<key>count</key>
-			<integer>14</integer>
+			<integer>15</integer>
 			<key>episode</key>
 			<string>permanent</string>
 			<key>heading</key>
 			<string>Plugin Required</string>
 			<key>lastSuppressed</key>
-			<real>816612480.18563104</real>
+			<real>817841568.13621294</real>
 			<key>selectionLabel</key>
 			<string>Use System Browser</string>
 			<key>title</key>
@@ -3148,7 +3164,7 @@
 	<key>SUHasLaunchedBefore</key>
 	<true/>
 	<key>SULastCheckTime</key>
-	<date>2026-11-20T12:28:48Z</date>
+	<date>2026-12-08T12:39:16Z</date>
 	<key>SUSendProfileInfo</key>
 	<false/>
 	<key>SUUpdateGroupIdentifier</key>
@@ -3219,7 +3235,7 @@
 	<key>findMode_iTerm</key>
 	<integer>2</integer>
 	<key>iTerm Version</key>
-	<string>3.7.8</string>
+	<string>3.7.9</string>
 	<key>kCPKSelectionViewPreferredModeKey</key>
 	<integer>0</integer>
 	<key>kCPKSelectionViewShowHSBTextFieldsKey</key>

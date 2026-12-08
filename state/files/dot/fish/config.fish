@@ -22,3 +22,7 @@ end
 # Added by OrbStack: command-line tools and integration
 # This won't be added again if you remove it.
 source ~/.orbstack/shell/init2.fish 2>/dev/null || :
+
+# Opt out of telemetry
+set -gx DO_NOT_TRACK 1
+set -gx T3CODE_TELEMETRY_ENABLED false

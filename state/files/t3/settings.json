@@ -1,4 +1,14 @@
 {
+  "favorites": [
+    {
+      "provider": "claudeAgent",
+      "model": "claude-fable-5-2"
+    },
+    {
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5"
+    }
+  ],
   "providerModelPreferences": {
     "codex": {
       "hiddenModels": [
@@ -72,6 +82,14 @@
         "deepseek-v41-flash-1017"
       ],
       "modelOrder": []
+    },
+    "antigravity": {
+      "hiddenModels": [
+        "claude-sonnet-4-6",
+        "claude-opus-4-6-thinking",
+        "gpt-oss-120b-medium"
+      ],
+      "modelOrder": []
     }
   },
   "projectSettingsOverrides": {
@@ -80,10 +98,22 @@
         "instanceId": "claudeAgent",
         "model": "claude-opus-5-5"
       }
+    },
+    "463208a9-1d7f-4351-9a4d-68543dd853b0": {
+      "defaultModelSelection": {
+        "instanceId": "claudeAgent",
+        "model": "claude-opus-5-5"
+      }
     }
   },
   "projectSettingsFolded": true,
+  "providerDisplayNamesMigrated": true,
+  "enableDeviceSupport": true,
+  "deviceOnboardingCompleted": true,
+  "githubStarPromptDismissed": true,
   "idleCompaction": "onReturn",
+  "defaultTheme": "echo-void",
+  "defaultThemeSetAt": "2026-11-15T00:17:17.117Z",
   "textGenerationModelSelection": {
     "instanceId": "claudeAgent",
     "model": "claude-opus-5-5",
@@ -110,10 +140,13 @@
     },
     "cursor": {
       "driver": "cursor",
-      "displayName": "Cursor",
+      "displayName": "Grok Build",
+      "enabled": true
+    },
+    "antigravity": {
+      "driver": "antigravity",
+      "displayName": "Antigravity",
       "enabled": true
     }
-  },
-  "defaultTheme": "echo-void",
-  "defaultThemeSetAt": "2026-11-15T00:17:17.117Z"
+  }
 }

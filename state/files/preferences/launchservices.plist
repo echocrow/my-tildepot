@@ -6,7 +6,7 @@
 	<array>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816872734</integer>
+			<integer>818458118</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -99,7 +99,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -127,7 +127,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816788415</integer>
+			<integer>818426355</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -140,7 +140,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816630313</integer>
+			<integer>817222794</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -153,7 +153,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816871287</integer>
+			<integer>818440273</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -257,7 +257,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816872488</integer>
+			<integer>818464969</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -296,7 +296,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -390,21 +390,8 @@
 			<string>com.sublimetext.4</string>
 		</dict>
 		<dict>
-			<key>LSHandlerContentType</key>
-			<string>com.apple.ical.backup-package</string>
 			<key>LSHandlerModificationDate</key>
-			<integer>786024357</integer>
-			<key>LSHandlerPreferredVersions</key>
-			<dict>
-				<key>LSHandlerRoleAll</key>
-				<string>-</string>
-			</dict>
-			<key>LSHandlerRoleAll</key>
-			<string>com.apple.ical</string>
-		</dict>
-		<dict>
-			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -417,7 +404,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -430,7 +417,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816871287</integer>
+			<integer>818458051</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -456,7 +443,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -469,7 +456,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -482,7 +469,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -495,7 +482,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -508,7 +495,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -521,7 +508,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -547,7 +534,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816873280</integer>
+			<integer>818083739</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -560,7 +547,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816831017</integer>
+			<integer>818080740</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -742,7 +729,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816870974</integer>
+			<integer>818346309</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -768,7 +755,7 @@
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
-			<integer>816876102</integer>
+			<integer>817136827</integer>
 			<key>LSHandlerPreferredVersions</key>
 			<dict>
 				<key>LSHandlerRoleAll</key>
@@ -817,6 +804,19 @@
 			</dict>
 			<key>LSHandlerRoleAll</key>
 			<string>com.sublimetext.4</string>
+		</dict>
+		<dict>
+			<key>LSHandlerContentType</key>
+			<string>com.apple.ical.backup-package</string>
+			<key>LSHandlerModificationDate</key>
+			<integer>817306896</integer>
+			<key>LSHandlerPreferredVersions</key>
+			<dict>
+				<key>LSHandlerRoleAll</key>
+				<string>-</string>
+			</dict>
+			<key>LSHandlerRoleAll</key>
+			<string>com.apple.ical</string>
 		</dict>
 		<dict>
 			<key>LSHandlerModificationDate</key>
